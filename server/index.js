@@ -11,10 +11,14 @@ const app = express();
 /* 🔥 FIX CORS PROPERLY */
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: [
+      "http://localhost:5173",
+      "https://voice-assistant-xi-nine.vercel.app",
+    ],
     credentials: true,
   })
 );
+
 
 app.use(express.json());
 
